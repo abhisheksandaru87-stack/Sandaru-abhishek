@@ -1,0 +1,197 @@
+<!--
+  Personal Portfolio — single-file HTML
+  Instructions: Open this file in a browser to preview.
+  Replace the placeholders (<title>My Website — Sandaru</title>
+, ABOUT_TEXT, project items, email) with your own content.
+  Comments are in English and Sinhala.
+-->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sandaru Abhishek — Portfolio</title>
+  <meta name="description" content="Personal portfolio">
+  <style>
+    :root{
+      --bg:#0f1724; /* dark navy */
+      --card:#0b1220;
+      --accent:#7c3aed; /* purple */
+      --muted:#98a1b2;
+      --glass: rgba(255,255,255,0.04);
+      --radius:16px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0; background:linear-gradient(180deg,var(--bg),#071226); color:#e6eef8; -webkit-font-smoothing:antialiased;}
+    .container{max-width:1000px;margin:40px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+    .brand{display:flex;gap:14px;align-items:center}
+    .avatar{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#06b6d4);display:flex;align-items:center;justify-content:center;font-weight:700;color:white}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px}
+    nav a:hover{color:white}
+
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:var(--radius);padding:26px;box-shadow:0 8px 30px rgba(2,6,23,0.6);}
+
+    .hero{display:grid;grid-template-columns:1fr 320px;gap:24px;align-items:center}
+    .hero h1{margin:0;font-size:32px}
+    .hero p{color:var(--muted);line-height:1.6}
+    .buttons{margin-top:16px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),#06b6d4);color:white}
+    .btn-ghost{border:1px solid rgba(255,255,255,0.06);color:var(--muted);}
+
+    .skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+    .skill{background:var(--glass);padding:8px 12px;border-radius:999px;color:var(--muted);font-size:13px}
+
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:18px}
+    .project{padding:14px;border-radius:12px;background:linear-gradient(180deg,rgba(255,255,255,0.01),transparent);border:1px solid rgba(255,255,255,0.03)}
+    .project h3{margin:0 0 6px 0}
+    .project p{margin:0;color:var(--muted);font-size:14px}
+
+    footer{margin-top:28px;color:var(--muted);font-size:14px;text-align:center}
+
+    /* Responsive */
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr;}
+      .projects{grid-template-columns:1fr}
+      .avatar{width:56px;height:56px}
+    }
+
+    /* small helper for contact */
+    .contact-form{display:flex;flex-direction:column;gap:8px}
+    .input, .textarea{background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.04);padding:10px;border-radius:8px;color:inherit}
+    .textarea{min-height:110px}
+    .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="avatar">SA</div>
+        <div>
+          <div style="font-weight:700">Sandaru Abhishek</div>
+          <div class="muted" style="font-size:13px;margin-top:4px">Web developer • Python • JavaScript</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="card hero">
+        <div>
+          <h1>Hello — I'm <span style="color:var(--accent)">Sandaru</span></h1>
+          <p>I'm learning to code with Python and web technologies. I build simple, clean websites and small automation tools. මේක ඔබේ පුද්ගලික වෙබ් අඩවියක් — එහි තොරතුරු වෙනස් කරුවන්.</p>
+
+          <div class="skills">
+            <div class="skill">Python</div>
+            <div class="skill">HTML &amp; CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Flask</div>
+            <div class="skill">Git</div>
+          </div>
+
+          <div class="buttons">
+            <a class="btn btn-primary" href="#contact">Contact me</a>
+            <a class="btn btn-ghost" href="#projects">See projects</a>
+          </div>
+        </div>
+
+        <aside>
+          <div style="display:flex;flex-direction:column;gap:10px">
+            <div class="card" style="padding:14px;text-align:center">
+              <div style="font-size:18px;font-weight:700">Quick info</div>
+              <div class="muted" style="margin-top:8px">Based in Sri Lanka</div>
+              <div style="margin-top:10px"><strong>Email:</strong> <a href="mailto:you@example.com" style="color:var(--accent)">you@example.com</a></div>
+            </div>
+
+            <div class="card" style="padding:12px;text-align:center">
+              <div style="font-size:14px;font-weight:700">Download CV</div>
+              <div style="margin-top:8px"><a class="btn btn-ghost" href="#">PDF</a></div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="about" style="margin-top:20px">
+        <div class="card" style="padding:20px">
+          <h2>About me</h2>
+          <p class="muted">Hi — I'm Sandaru. I started learning Python recently and I'm building small web projects to practice. මේක ඔබේ About කොටස — ඔබට කැමති විදියට වෙනස් කරන්න.</p>
+        </div>
+      </section>
+
+      <section id="projects" style="margin-top:18px">
+        <h2 style="margin-bottom:10px">Projects</h2>
+        <div class="projects">
+          <div class="project">
+            <h3>1) Simple Calculator</h3>
+            <p>Python-based calculator that runs on the command line. A basic utility for learning functions and input parsing.</p>
+          </div>
+          <div class="project">
+            <h3>2) To‑Do Web App</h3>
+            <p>Small Flask app with a simple database to store tasks. Practice with routes and forms.</p>
+          </div>
+          <div class="project">
+            <h3>3) Portfolio Website</h3>
+            <p>This single-file HTML is the portfolio. You can edit text, projects, and contact details.</p>
+          </div>
+          <div class="project">
+            <h3>4) Number Guessing Game</h3>
+            <p>Console game in Python — good for practicing control flow and random numbers.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" style="margin-top:18px">
+        <div class="card" style="padding:18px">
+          <h2>Contact</h2>
+          <p class="muted">Send me a message — replace the email in the form action or use the Mailto button.</p>
+
+          <form class="contact-form" onsubmit="handleContact(event)">
+            <input class="input" id="name" placeholder="Your name" required>
+            <input class="input" id="email" type="email" placeholder="Your email" required>
+            <textarea class="textarea" id="message" placeholder="Message"></textarea>
+            <div style="display:flex;gap:10px">
+              <button class="btn btn-primary" type="submit">Send</button>
+              <a class="btn btn-ghost" id="mailtoBtn">Open mail app</a>
+            </div>
+            <div id="status" style="margin-top:8px;color:var(--muted)"></div>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      Made with ❤️ — Edit this file to personalize. • © 2025
+    </footer>
+  </div>
+
+  <script>
+    // small JS for contact
+    function handleContact(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const message = document.getElementById('message').value;
+      const subject = encodeURIComponent('Message from ' + name);
+      const body = encodeURIComponent(message + '\n\nContact: ' + email);
+      const mailto = 'mailto:you@example.com?subject=' + subject + '&body=' + body;
+      // Open user's mail app
+      window.location.href = mailto;
+      document.getElementById('status').textContent = 'Opening mail app...';
+    }
+
+    // mailto button
+    document.getElementById('mailtoBtn').addEventListener('click', function(){
+      window.location.href = 'mailto:you@example.com';
+    });
+  </script>
+</body>
+</html>
